@@ -54,7 +54,7 @@
   "devDependencies": {
     "@types/node": "^14.15.0",
     "@schematics/angular": "^14.2.8",
-    "@angular/cli": "^15.2.2"
+    "@angular/cli": "^22.3.1"
   },
   "files": [
     "lib",
